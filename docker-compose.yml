@@ -1,0 +1,38 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: xforge-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: xforge
+      POSTGRES_PASSWORD: xforge_dev_password
+      POSTGRES_DB: xforge
+    ports:
+      - "5432:5432"
+    volumes:
+      - xforge_pgdata:/var/lib/postgresql/data
+
+  redis:
+    image: redis:7-alpine
+    container_name: xforge-redis
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+
+  minio:
+    image: minio/minio:latest
+    container_name: xforge-minio
+    restart: unless-stopped
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: xforge_minio
+      MINIO_ROOT_PASSWORD: xforge_minio_password
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    volumes:
+      - xforge_s3data:/data
+
+volumes:
+  xforge_pgdata:
+  xforge_s3data:
