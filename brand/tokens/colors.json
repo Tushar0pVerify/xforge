@@ -1,0 +1,40 @@
+{
+  "$schema": "https://xforge.dev/schemas/tokens/colors.json",
+  "brand": "XForge",
+  "monochrome": {
+    "pureBlack": "#000000",
+    "graphite": "#1D1D1F",
+    "darkGray": "#424245",
+    "neutralGray": "#86868B",
+    "silver": "#F5F5F7",
+    "pureWhite": "#FFFFFF"
+  },
+  "functional": {
+    "success": "#16A34A",
+    "warning": "#D97706",
+    "error": "#DC2626",
+    "info": "#2563EB"
+  },
+  "themes": {
+    "light": {
+      "default": true,
+      "background": "#FFFFFF",
+      "surface": "#F5F5F7",
+      "foreground": "#1D1D1F",
+      "muted": "#86868B",
+      "border": "#E5E5EA",
+      "accent": "#000000",
+      "accentForeground": "#FFFFFF"
+    },
+    "dark": {
+      "default": false,
+      "background": "#000000",
+      "surface": "#1D1D1F",
+      "foreground": "#FFFFFF",
+      "muted": "#86868B",
+      "border": "#2C2C2E",
+      "accent": "#FFFFFF",
+      "accentForeground": "#000000"
+    }
+  }
+}
