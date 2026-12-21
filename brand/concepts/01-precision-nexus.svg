@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <!-- Concept 01: Precision Nexus — Interlocking geometric X + F on a 128x128 grid -->
+  <path d="M24 24H42L64 52L86 24H104V38H87L73 56L92 80H104V94H85L64 67L43 94H24L53 56L24 24Z" fill="#000000"/>
+  <rect x="76" y="54" width="28" height="12" fill="#000000"/>
+  <rect x="88" y="24" width="16" height="80" fill="#000000"/>
+  <rect x="88" y="24" width="16" height="80" fill="#000000"/>
+  <path d="M88 24H104V38H88V24ZM88 54H104V66H88V54Z" fill="#000000"/>
+  <!-- Clean negative-space separation for F crossbar -->
+  <rect x="74" y="51" width="14" height="3" fill="#FFFFFF"/>
+  <rect x="74" y="66" width="14" height="3" fill="#FFFFFF"/>
+</svg>

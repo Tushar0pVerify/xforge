@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <!-- Concept 02: Monolith Aperture — Rounded-square monolith with negative-space XF cut -->
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="#000000"/>
+  <!-- Negative-space X -->
+  <path d="M32 36H46L58 54L70 36H84L65 64L84 92H70L58 74L46 92H32L51 64L32 36Z" fill="#FFFFFF"/>
+  <!-- Negative-space F stem & arms -->
+  <rect x="76" y="36" width="24" height="11" fill="#FFFFFF"/>
+  <rect x="76" y="58" width="19" height="11" fill="#FFFFFF"/>
+  <rect x="76" y="36" width="11" height="56" fill="#FFFFFF"/>
+</svg>

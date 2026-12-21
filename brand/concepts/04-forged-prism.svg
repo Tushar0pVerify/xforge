@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <!-- Concept 04: Forged Prism — Architectural flat facets (no gradients) -->
+  <!-- Primary black X-diagonal + F upper block -->
+  <polygon points="22,24 42,24 72,64 42,104 22,104 52,64" fill="#000000"/>
+  <!-- Secondary graphite counter-diagonal -->
+  <polygon points="68,24 88,24 58,64 88,104 68,104 38,64" fill="#424245"/>
+  <!-- Crisp F structural bar -->
+  <polygon points="74,24 106,24 106,38 88,38 88,56 102,56 102,69 88,69 88,104 74,104" fill="#000000"/>
+</svg>
